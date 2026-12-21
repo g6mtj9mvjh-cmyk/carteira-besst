@@ -9,7 +9,7 @@ const compacto = (v) => {
 };
 
 function escalaMax(max) {
-  if (max <= 0) return 1;
+  if (max <= 0) return 100;
   const p = Math.pow(10, Math.floor(Math.log10(max)));
   for (const k of [1, 2, 2.5, 5, 10]) if (k * p >= max) return k * p;
   return 10 * p;

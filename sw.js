@@ -1,6 +1,6 @@
 // Service worker: guarda os arquivos do app para abrir sem internet.
 // Os dados vêm da planilha e não passam por aqui.
-const VERSAO = 'besst-v1';
+const VERSAO = 'besst-v2';
 const ARQUIVOS = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/app.js', 'js/store.js', 'js/util.js', 'js/calc.js', 'js/invest.js', 'js/charts.js', 'js/ui.js', 'js/icons.js',
