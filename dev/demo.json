@@ -1,0 +1,1702 @@
+{
+"ano": 2027,
+"ajustes": {
+"limiteGastos": 0.75,
+"metaInvest": 0.25,
+"alertaOrcamento": 0.8,
+"reservaMeses": 6,
+"categorias": [
+{
+"nome": "Moradia",
+"orcamento": 2500
+},
+{
+"nome": "Contas",
+"orcamento": 600
+},
+{
+"nome": "Transporte",
+"orcamento": 1200
+},
+{
+"nome": "Alimentação",
+"orcamento": 1500
+},
+{
+"nome": "Saúde",
+"orcamento": 700
+},
+{
+"nome": "Lazer",
+"orcamento": 600
+},
+{
+"nome": "Compras",
+"orcamento": 800
+},
+{
+"nome": "Assinaturas",
+"orcamento": 250
+},
+{
+"nome": "Estudos",
+"orcamento": 300
+},
+{
+"nome": "Outros",
+"orcamento": 200
+},
+{
+"nome": "Imprevistos",
+"orcamento": 300
+},
+{
+"nome": "Tarifas e impostos",
+"orcamento": 100
+}
+]
+},
+"meses": [
+{
+"receitas": [
+{
+"tipo": "Salário",
+"data": "2027-01-05",
+"valor": 15000
+}
+],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": true
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": true
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": true
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": true
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": true
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": true
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-01-19",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 218.2,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-20",
+"item": "Restaurante",
+"categoria": "Alimentação",
+"valor": 193.29,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-01-03",
+"item": "Livraria",
+"categoria": "Estudos",
+"valor": 239.99,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-16",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 117.07,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-01-07",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 378.45,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-18",
+"item": "Farmácia",
+"categoria": "Saúde",
+"valor": 321.94,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-13",
+"item": "Farmácia",
+"categoria": "Saúde",
+"valor": 251.87,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-08",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 250.38,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-17",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 163.43,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-01-22",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 300.92,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-25",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 364.91,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-10",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 301.93,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-01-28",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 120.65,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-01-24",
+"item": "Livraria",
+"categoria": "Estudos",
+"valor": 351.66,
+"essencialidade": "Essencial"
+}
+],
+"invest": {
+"btg": {
+"aporte": 1500,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 1000,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [
+{
+"tipo": "Salário",
+"data": "2027-02-05",
+"valor": 15000
+}
+],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": true
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": true
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": true
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": true
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": true
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": true
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-02-23",
+"item": "Farmácia",
+"categoria": "Saúde",
+"valor": 304.78,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-13",
+"item": "Farmácia",
+"categoria": "Saúde",
+"valor": 283.48,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-15",
+"item": "Livraria",
+"categoria": "Estudos",
+"valor": 367.25,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-12",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 59.6,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-16",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 102.03,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-14",
+"item": "Cinema",
+"categoria": "Lazer",
+"valor": 301.54,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-02-10",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 174.51,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-02-13",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 228.78,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-02-19",
+"item": "Livraria",
+"categoria": "Estudos",
+"valor": 169.69,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-11",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 267.1,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-28",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 124.29,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-22",
+"item": "Livraria",
+"categoria": "Estudos",
+"valor": 271.93,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-02-28",
+"item": "Cinema",
+"categoria": "Lazer",
+"valor": 140.87,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-02-19",
+"item": "Livraria",
+"categoria": "Estudos",
+"valor": 227.03,
+"essencialidade": "Essencial"
+}
+],
+"invest": {
+"btg": {
+"aporte": 1500,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 1000,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [
+{
+"tipo": "Salário",
+"data": "2027-03-05",
+"valor": 15000
+}
+],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": true
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": true
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": true
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": true
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": true
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": true
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-21",
+"item": "Cinema",
+"categoria": "Lazer",
+"valor": 99.95,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-19",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 119.82,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-03",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 196.11,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-03-16",
+"item": "Cinema",
+"categoria": "Lazer",
+"valor": 56.42,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-03",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 170.71,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-01",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 129.33,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-03-14",
+"item": "Loja de roupas",
+"categoria": "Compras",
+"valor": 334.83,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-20",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 243.16,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-03-13",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 280.05,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-03-18",
+"item": "Restaurante",
+"categoria": "Alimentação",
+"valor": 337.72,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-17",
+"item": "Restaurante",
+"categoria": "Alimentação",
+"valor": 108.76,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "2027-03-10",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 27.57,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-03-20",
+"item": "Mercado",
+"categoria": "Alimentação",
+"valor": 215.13,
+"essencialidade": "Essencial"
+},
+{
+"data": "2027-03-14",
+"item": "Combustível",
+"categoria": "Transporte",
+"valor": 128.52,
+"essencialidade": "Essencial"
+}
+],
+"invest": {
+"btg": {
+"aporte": 1500,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 1000,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+},
+{
+"receitas": [],
+"fixos": [
+{
+"item": "Aluguel",
+"categoria": "Moradia",
+"valor": 2200,
+"pago": false
+},
+{
+"item": "Condomínio",
+"categoria": "Moradia",
+"valor": 300,
+"pago": false
+},
+{
+"item": "Internet",
+"categoria": "Contas",
+"valor": 120,
+"pago": false
+},
+{
+"item": "Energia",
+"categoria": "Contas",
+"valor": 260,
+"pago": false
+},
+{
+"item": "Plano de saúde",
+"categoria": "Saúde",
+"valor": 480,
+"pago": false
+},
+{
+"item": "Academia",
+"categoria": "Saúde",
+"valor": 120,
+"pago": false
+}
+],
+"cartao": [
+{
+"data": "",
+"item": "Streaming",
+"categoria": "Assinaturas",
+"valor": 39.9,
+"essencialidade": "Supérfluo"
+},
+{
+"data": "",
+"item": "Nuvem",
+"categoria": "Assinaturas",
+"valor": 9.9,
+"essencialidade": "Essencial"
+},
+{
+"data": "",
+"item": "Música",
+"categoria": "Assinaturas",
+"valor": 21.9,
+"essencialidade": "Supérfluo"
+}
+],
+"invest": {
+"btg": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+},
+"xp": {
+"aporte": 0,
+"resgate": 0,
+"saldo": null
+}
+}
+}
+],
+"parcelas": [
+{
+"item": "Notebook",
+"categoria": "Compras",
+"valor": 350,
+"essencialidade": "Essencial",
+"mesInicio": 1,
+"parcelaNoMes": 3,
+"total": 10
+},
+{
+"item": "Curso",
+"categoria": "Estudos",
+"valor": 120,
+"essencialidade": "Essencial",
+"mesInicio": 2,
+"parcelaNoMes": 1,
+"total": 6
+}
+],
+"saldoInicial": {
+"btg": 5000,
+"xp": 8000
+},
+"ATIVOS": [
+[
+"BBAS3",
+"Banco do Brasil",
+"Bancos",
+22.5,
+0.004,
+19.1,
+28.4,
+3.1,
+32,
+true,
+""
+],
+[
+"TAEE11",
+"Taesa",
+"Energia",
+36.2,
+-0.002,
+31,
+39,
+4.8,
+23.9,
+true,
+""
+],
+[
+"SAPR11",
+"Sanepar",
+"Saneamento",
+29.9,
+0.01,
+24,
+33,
+5.2,
+40,
+true,
+""
+],
+[
+"BBSE3",
+"BB Seguridade",
+"Seguros",
+38.4,
+0.0,
+31,
+41,
+4.7,
+7,
+true,
+""
+],
+[
+"VIVT3",
+"Telefônica Brasil",
+"Telecomunicações",
+31.8,
+0.003,
+26,
+34,
+2.2,
+20.7,
+true,
+""
+]
+],
+"OPERACOES": [
+[
+"2026-11-10",
+"BBAS3",
+"Compra",
+100,
+21.0,
+0,
+""
+],
+[
+"2026-11-10",
+"TAEE11",
+"Compra",
+40,
+34.5,
+0,
+""
+],
+[
+"2026-11-10",
+"SAPR11",
+"Compra",
+60,
+27.2,
+0,
+""
+],
+[
+"2026-12-02",
+"BBSE3",
+"Compra",
+30,
+36.1,
+0,
+""
+],
+[
+"2026-12-02",
+"VIVT3",
+"Compra",
+40,
+30.4,
+0,
+""
+]
+],
+"PROVENTOS": [
+[
+"BBAS3",
+"JCP",
+"2026-11-20",
+"2026-12-12",
+0.21,
+"",
+"",
+""
+],
+[
+"TAEE11",
+"Dividendo",
+"2026-12-01",
+"2027-01-15",
+0.9,
+"",
+"",
+""
+],
+[
+"SAPR11",
+"JCP",
+"2026-12-15",
+"2027-06-20",
+0.35,
+"",
+"",
+""
+]
+],
+"DIVIDENDOS_HIST": [
+[
+"BBAS3",
+2021,
+1.13,
+"3,6,9,12",
+"Exemplo"
+],
+[
+"BBAS3",
+2022,
+2.09,
+"3,6,9,12",
+"Exemplo"
+],
+[
+"BBAS3",
+2023,
+2.29,
+"3,6,9,12",
+"Exemplo"
+],
+[
+"BBAS3",
+2024,
+2.61,
+"3,6,9,12",
+"Exemplo"
+],
+[
+"BBAS3",
+2025,
+1.18,
+"3,6,9,12",
+"Exemplo"
+],
+[
+"TAEE11",
+2021,
+4.5,
+"1,8,11",
+"Exemplo"
+],
+[
+"TAEE11",
+2022,
+4.85,
+"1,8,11",
+"Exemplo"
+],
+[
+"TAEE11",
+2023,
+2.91,
+"1,8,11",
+"Exemplo"
+],
+[
+"TAEE11",
+2024,
+3.53,
+"1,8,11",
+"Exemplo"
+],
+[
+"TAEE11",
+2025,
+3.23,
+"1,8,11",
+"Exemplo"
+],
+[
+"SAPR11",
+2021,
+1.09,
+"6",
+"Exemplo"
+],
+[
+"SAPR11",
+2022,
+1.51,
+"6",
+"Exemplo"
+],
+[
+"SAPR11",
+2023,
+1.52,
+"6",
+"Exemplo"
+],
+[
+"SAPR11",
+2024,
+1.55,
+"6",
+"Exemplo"
+],
+[
+"SAPR11",
+2025,
+1.96,
+"6",
+"Exemplo"
+],
+[
+"BBSE3",
+2021,
+2.4,
+"2,8",
+"Exemplo"
+],
+[
+"BBSE3",
+2022,
+3.6,
+"2,8",
+"Exemplo"
+],
+[
+"BBSE3",
+2023,
+4.1,
+"2,8",
+"Exemplo"
+],
+[
+"BBSE3",
+2024,
+4.4,
+"2,8",
+"Exemplo"
+],
+[
+"BBSE3",
+2025,
+4.3,
+"2,8",
+"Exemplo"
+],
+[
+"VIVT3",
+2022,
+1.5,
+"4",
+"Exemplo"
+],
+[
+"VIVT3",
+2023,
+1.0,
+"4",
+"Exemplo"
+],
+[
+"VIVT3",
+2024,
+0.95,
+"4",
+"Exemplo"
+],
+[
+"VIVT3",
+2025,
+1.05,
+"4",
+"Exemplo"
+]
+],
+"RENDA_FIXA": [
+[
+"CDB",
+"Banco Exemplo",
+"CDB",
+"CDI",
+100,
+"2026-07-01",
+"2028-07-01",
+8000,
+false,
+"",
+""
+],
+[
+"LCI",
+"Banco Exemplo",
+"LCI",
+"CDI",
+92,
+"2026-10-01",
+"2027-10-01",
+3000,
+true,
+"",
+""
+]
+],
+"METAS": [
+[
+"salarioAlvo",
+20000
+],
+[
+"dyTeto",
+0.06
+],
+[
+"anosMedia",
+5
+],
+[
+"peso_Bancos",
+0.2
+],
+[
+"peso_Energia",
+0.2
+],
+[
+"peso_Saneamento",
+0.2
+],
+[
+"peso_Seguros",
+0.2
+],
+[
+"peso_Telecomunicações",
+0.2
+],
+[
+"peso_Outros setores",
+0
+]
+],
+"indices": {
+"CDI": [],
+"IPCA": [],
+"SELIC": [
+[
+"2026-12-10",
+14.25
+]
+]
+},
+"atualizadoEm": "2026-12-21T10:00:00Z"
+}
