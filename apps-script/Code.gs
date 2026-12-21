@@ -304,14 +304,17 @@ function gravarTabela_(ss, nome, linhas) {
 
 /** Cotação e faixa de 52 semanas pelo GOOGLEFINANCE (gratuito, com atraso). */
 function formulasAtivos_(aba, n) {
+  // Em planilhas com vírgula decimal (pt_BR) o separador de argumentos é ';'.
+  var loc = aba.getParent().getSpreadsheetLocale() || '';
+  var s = /^(en|ja|zh|ko|th|he|iw|hi)/.test(loc) ? ',' : ';';
   var f = [];
   for (var i = 0; i < n; i++) {
     var r = i + 2, t = '"BVMF:"&$A' + r;
     f.push([
-      '=IFERROR(GOOGLEFINANCE(' + t + ',"price"),"")',
-      '=IFERROR(GOOGLEFINANCE(' + t + ',"changepct")/100,"")',
-      '=IFERROR(GOOGLEFINANCE(' + t + ',"low52"),"")',
-      '=IFERROR(GOOGLEFINANCE(' + t + ',"high52"),"")'
+      '=IFERROR(GOOGLEFINANCE(' + t + s + '"price")' + s + '"")',
+      '=IFERROR(GOOGLEFINANCE(' + t + s + '"changepct")/100' + s + '"")',
+      '=IFERROR(GOOGLEFINANCE(' + t + s + '"low52")' + s + '"")',
+      '=IFERROR(GOOGLEFINANCE(' + t + s + '"high52")' + s + '"")'
     ]);
   }
   aba.getRange(2, 4, n, 4).setFormulas(f);
